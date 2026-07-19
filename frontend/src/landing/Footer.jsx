@@ -55,8 +55,8 @@ export default function Footer() {
                             </h3>
 
                             <ul className="space-y-3 text-gray-400">
-                                <li>info@kainova.ai</li>
-                                <li>+91 XXXXX XXXXX</li>
+                                <li>info@kainova.in</li>
+                                <li>+91 9288049645</li>
                                 <li>India</li>
                             </ul>
                         </div>

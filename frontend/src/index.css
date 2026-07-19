@@ -1,12 +1,25 @@
 @import "tailwindcss";
 
+@theme {
+  --color-primary: #F97316;
+  --color-accent: #FDBA74;
+  --color-dark: #111827;
+  --color-light: #F9FAFB;
+  --color-muted: #9CA3AF;
+}
+
 * {
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
-  font-family: system-ui, -apple-system;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   background: #f8fafc;
+  color: #111827;
   overflow-x: hidden;
 }
