@@ -2,11 +2,54 @@
 <html lang="en">
 
 <head>
+  <!-- Basic -->
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="./src/assets/logo.png" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title> Kainova</title>
+
+  <!-- Title -->
+  <title>Kainova AI & Robotics | Building the Future with AI</title>
+
+  <!-- SEO -->
+  <meta name="description"
+    content="Kainova AI & Robotics develops AI-powered software, robotics solutions, intelligent automation, web applications, and scalable digital products." />
+
+  <meta name="keywords"
+    content="Kainova, AI, Robotics, Artificial Intelligence, Machine Learning, Automation, Software Development" />
+
+  <meta name="author" content="Kainova AI & Robotics" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#F97316" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://kainova.in/" />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <link rel="apple-touch-icon" href="/logo.png" />
+
+  <!-- PWA -->
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kainova.in/" />
+  <meta property="og:title" content="Kainova AI & Robotics" />
+  <meta property="og:description"
+    content="Building the Future with AI. AI solutions, robotics and intelligent software." />
+  <meta property="og:image" content="https://kainova.in/og-image.png" />
+  <meta property="og:site_name" content="Kainova AI & Robotics" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kainova AI & Robotics" />
+  <meta name="twitter:description"
+    content="AI-powered software, robotics systems, automation and modern digital solutions." />
+  <meta name="twitter:image" content="https://kainova.in/og-image.png" />
+
+  <!-- Tailwind (Development Only) -->
   <script src="https://cdn.tailwindcss.com"></script>
+
   <script>
     tailwind.config = {
       theme: {
@@ -24,9 +67,16 @@
   </script>
 </head>
 
-<body>
+<body class="bg-white text-dark antialiased">
+
+  <noscript>
+    You need to enable JavaScript to run this application.
+  </noscript>
+
   <div id="root"></div>
+
   <script type="module" src="/src/main.jsx"></script>
+
 </body>
 
 </html>
