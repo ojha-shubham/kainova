@@ -32,7 +32,7 @@ export default function Navbar() {
                         <div className="flex items-center gap-2 group cursor-pointer shrink-0">
                             <img src={logo} alt="Logo" className="h-8 w-auto transition-transform group-hover:scale-110" />
                             <span className={`text-xl font-black tracking-tighter transition-colors ${scrolled ? "text-slate-900" : "text-white"}`}>
-                                Kainova <span className="text-accent italic font-serif">Robotics & AI Solutions</span>
+                                Kainova <span className="text-accent italic font-serif">Robotics & AI</span>
                             </span>
                         </div>
                         <nav className="hidden md:flex items-center gap-10">
