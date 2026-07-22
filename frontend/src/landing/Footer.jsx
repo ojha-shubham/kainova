@@ -69,20 +69,23 @@ export default function Footer() {
                 <div className="py-10 overflow-hidden border-b border-white/10">
 
                     <div className="flex flex-wrap justify-center gap-6 text-white/20 font-black text-xl md:text-3xl">
-
-                        <span>AI</span>
                         <span>•</span>
-
-                        <span>ROBOTICS</span>
-                        <span>•</span>
-
-                        <span>AUTOMATION</span>
-                        <span>•</span>
-
-                        <span>MACHINE LEARNING</span>
-                        <span>•</span>
-
                         <span>SOFTWARE</span>
+
+                        <span>•</span>
+                        <span>AI</span>
+
+                        <span>•</span>
+                        <span>ROBOTICS</span>
+
+                        <span>•</span>
+                        <span>AUTOMATION</span>
+
+                        <span>•</span>
+                        <span>MACHINE LEARNING</span>
+
+
+
 
                     </div>
 
@@ -92,7 +95,7 @@ export default function Footer() {
                 <div className="pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
 
                     <p className="text-gray-500 text-sm">
-                        © {new Date().getFullYear()} Kainova Robotics & AI.
+                        Copyright © {new Date().getFullYear()} Kainova Robotics & AI Solutions Private Limited.
                         All Rights Reserved.
                     </p>
 
