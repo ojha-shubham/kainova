@@ -56,7 +56,7 @@ export default function Footer() {
 
                             <ul className="space-y-3 text-gray-400">
                                 <li>info@kainova.in</li>
-                                <li>+91 9288049645</li>
+                                {/* <li>+91 9288049645</li> */}
                                 <li>India</li>
                             </ul>
                         </div>
@@ -92,7 +92,7 @@ export default function Footer() {
                 <div className="pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
 
                     <p className="text-gray-500 text-sm">
-                        © {new Date().getFullYear()} Kainova AI & Robotics.
+                        © {new Date().getFullYear()} Kainova Robotics & AI.
                         All Rights Reserved.
                     </p>
 

@@ -16,7 +16,7 @@ export default function About() {
                     <div className="w-24 h-1 bg-accent mx-auto mt-6 rounded-full"></div>
 
                     <p className="mt-8 text-gray-600 text-lg leading-relaxed">
-                        Kainova AI & Robotics is a technology company dedicated to
+                        Kainova Robotics & AI is a technology company dedicated to
                         creating intelligent solutions through Artificial Intelligence,
                         Robotics, Automation, and Modern Software Engineering.
                     </p>
